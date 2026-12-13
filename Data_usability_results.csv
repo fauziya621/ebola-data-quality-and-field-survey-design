@@ -1,0 +1,17 @@
+Tester ID,Order,Session,Version,ENTRY 1 (seconds),ENTRY 2 (seconds),ENTRY 3 (seconds),Average,Mistakes / COMMENTS
+CC401,A,1,A,209,146,136,163.7,0
+CC401,A,2,B,116,117,102,111.7,0
+CC402,B,1,B,107,80,89,92,couldn't  see age clearly 
+CC402,A,2,A,113,120,126,119.7,0
+CC403,A,1,A,134,132,130,132,0
+CC403,A,2,B,103,100,90,97.7,0
+CC404,B,1,B,100,97,90,95.7,0
+CC404,B,2,A,119,116,110,115,0
+CC405,A,1,A,153,137,135,141.7,0
+CC405,A,2,B,97,95,94,95.3,"""version B Feels more modern"""
+,,,,,,,,
+,,,,,,,,
+RESULTS,Avg per entry,Entry 1,Entry 3,,,,,
+Version A,134 s (2:14),146 s,127 s,,,,,
+Version B,98 s (1:38),105 s,93s,,,,,
+"In a pilot test, 5 participants completed three entries on each prototype, with the order alternated (3 began with A, 2 with B). Mean time per entry was 134 s on Version A and 98 s on Version B, about 27% faster. All five participants were faster on B, including both who used it first. One participant had difficulty reading the age field in B, so I plan to enlarge it. Limitations: small sample, one task card, and B changes several features at once, so the effect can't be attributed to one of them.",,,,,,,,
