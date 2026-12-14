@@ -1,6 +1,6 @@
-Ebola data quality and field data collection: an analysis and a design study
+#Ebola data quality and field data collection: an analysis and a design study
 This project has two parts. First, I analysed public 2014-2016 West African Ebola outbreak data to see how counting rules change a headline statistic. Second, I designed and tested a mobile field-survey form based on problems I observed as a field data collector in Nigeria. All data in the design study is fictional. Replace every [bracket] before publishing.
-Part 1: Data analysis
+##Part 1: Data analysis
 Notebook: (https://colab.research.google.com/drive/1PC8Auj0kIaT5AeUV_mvi_0T1yM6oMbQS?usp=sharing)
 Question. What share of reported Ebola cases ended in death in each country, and how reliable is that comparison?
 Data. Weekly case counts for 2014-2016 from the Humanitarian Data Exchange: 17,585 rows with the columns Indicator, Country, Date and value. Each row is one indicator for one country on one date, and the values are cumulative totals.
@@ -28,7 +28,7 @@ Nigeria
 36.4
 Limitations. These are reported deaths among reported cases, not true fatality rates. Counting rules differ by country and category, reporting is delayed, and Nigeria's rate rests on only 22 cases. A series labelled "Liberia 2" (40 cases) is unexplained, so I left it out of the comparison.
 Part 2: Design study
-Prototype: [Figma link]. Details: [link to design_study.md].
+##Prototype: [Figma link]. Details: https://docs.google.com/spreadsheets/d/16gn7pk8rhBLCF2ROM9_0woaPNqD5EwicxrALZV8Riyc/edit?usp=sharing
 Problem observed (anonymous). While working as a field data collector on an Ebola community knowledge survey in Nigeria in [month, year], I observed three things. Collectors retyped their own details before every interview while respondents waited. The interface did not distinguish live interviews from pre-filled drafts, so forms could be completed away from the interview site before the location was recorded (a pattern a supervisor confirmed). And local autosave worked well. These are design problems, not individual failings.
 Versions.
 • Version A (baseline) recreates those friction points in a generic form with fictional fields.
