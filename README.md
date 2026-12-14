@@ -1,5 +1,7 @@
 #Ebola data quality and field data collection: an analysis and a design study
+
 This project has two parts. First, I analysed public 2014-2016 West African Ebola outbreak data to see how counting rules change a headline statistic. Second, I designed and tested a mobile field-survey form based on problems I observed as a field data collector in Nigeria. All data in the design study is fictional. Replace every [bracket] before publishing.
+
 ##Part 1: Data analysis
 Notebook: (https://colab.research.google.com/drive/1PC8Auj0kIaT5AeUV_mvi_0T1yM6oMbQS?usp=sharing)
 Question. What share of reported Ebola cases ended in death in each country, and how reliable is that comparison?
