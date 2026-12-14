@@ -47,18 +47,29 @@ Version B was about 27% faster per entry. All five participants were faster on B
 **Limitations** - Small sample and one task card. B's times assume a collector profile that was already saved (the one-time setup was not timed), while A required collector details on every entry, so part of the difference comes from removing repeated typing by design. The test measured speed only, not the integrity checks.
 
 > **How the parts connect**
+
 Field experience, then data quality, then design. The counting problem in Part 1 shows how easily a quiet choice changes a conclusion, and Part 2 asks how better tools could prevent such problems at the point where data is collected.
+
 > **What I learned and next steps**
+
 • Numerators and denominators must cover the same group, and checking whether a number is possible is a basic quality test.
+
 • A prototype test can show speed differences but cannot show whether the integrity checks improve data validity.
+
 • Next: enlarge the age field, run a larger test with data collectors, test the supervisor flags, and rebuild Version B as a working HTML/CSS prototype.
 
 > **Files and links**
+
 • Notebook: (https://colab.research.google.com/drive/1PC8Auj0kIaT5AeUV_mvi_0T1yM6oMbQS?usp=sharing)
-• Design study: https://docs.google.com/spreadsheets/d/16gn7pk8rhBLCF2ROM9_0woaPNqD5EwicxrALZV8Riyc/edit?usp=sharing
+
+•Design study: https://docs.google.com/spreadsheets/d/16gn7pk8rhBLCF2ROM9_0woaPNqD5EwicxrALZV8Riyc/edit?usp=sharing
+
 • Figma prototype: https://www.figma.com/proto/pllDhfTnXjUihl8OcyiY5f/crystal-collect?node-id=2246-1370&p=f&viewport=1210%2C-77%2C0.12&t=wYm3HPw2hYkQIO13-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2274%3A1321&page-id=0%3A1&force-webgl1=1
+
 • Data: Data_usability_result.csv
+
 • Images: images/
 
 > **Ethics note**
+
 The analysis uses public data only. The design study uses fictional data only, and testers are recorded by ID. Observations from the field are anonymized, and no organization, respondent or location is named.
