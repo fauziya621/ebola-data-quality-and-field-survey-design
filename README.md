@@ -1,4 +1,4 @@
-#Ebola data quality and field data collection: an analysis and a design study
+> **Ebola data quality and field data collection: an analysis and a design study**
 
 This project has two parts. First, I analysed public 2014-2016 West African Ebola outbreak data to see how counting rules change a headline statistic. Second, I designed and tested a mobile field-survey form based on problems I observed as a field data collector in Nigeria. All data in the design study is fictional. Replace every [bracket] before publishing.
 
